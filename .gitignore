@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+data/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local evidence and generated files
+*.db
+*.db-*
+*.sqlite*
+*.eml
+*.log
+*-snapshot.json
+.coverage
+htmlcov/
+*.egg-info/
+*.zip
+
+# Workspace-local material
+/.agents/
+/.codex/
+/E%3A/
+/project instruction.txt
